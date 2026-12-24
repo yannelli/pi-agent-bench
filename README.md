@@ -49,7 +49,7 @@ python3 -m pi_agent_bench report results/run.jsonl --baseline old --fail-on-regr
 | `--apis` | `openai-completions`, `anthropic-messages` |
 | `--rounds`, `--warmup` | Measured and discarded rounds; default 20 and 2. Each round runs every case once in a seeded random order. |
 
-The report gives the median startup and turn times, the p95, and the change from the baseline build with a 95% bootstrap interval over paired rounds. It also lists CPU time of Pi and of each extension process, so a slower result points at its cause. A result is slower or faster only when the interval excludes zero.
+The report gives the median startup and turn times, the p95, and the change from the baseline build with a 95% bootstrap interval over paired rounds. It also lists CPU time of Pi and of each extension process, so a slower result shows which process used the time. A result is slower or faster only when the interval excludes zero.
 
 See [docs/methodology.md](docs/methodology.md) for the tiers, the checks, the timing boundaries and the benchmarks this design draws on.
 
