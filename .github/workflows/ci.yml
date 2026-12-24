@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -B -m unittest discover -s tests -v
+      - name: Fetch the pinned Pi host
+        run: python3 -B -m pi_agent_bench fetch-pi "$RUNNER_TEMP/pi"
+      # Without extensions a session needs no build; pi-rust-extensions runs the extension tiers.
+      - name: Replay the core suite against Pi alone
+        run: |
+          python3 -B -m pi_agent_bench run --pi "$RUNNER_TEMP/pi/pi" --tiers none --rounds 1 --warmup 0 > "$RUNNER_TEMP/none.jsonl"
+          python3 -B -m pi_agent_bench report "$RUNNER_TEMP/none.jsonl" --baseline none
