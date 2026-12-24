@@ -19,7 +19,7 @@ Pi v0.13.9 on a 16-core Graviton (Neoverse-V3), OpenAI replay, 20 paired rounds.
 | 15 | 99 | 635.0 | 518.4 | −18% |
 | all (32) | 143 | 1,282.8 | 1,051.9 | −18% |
 
-"Before" is the single pi-rust-extensions binary at `aae4bbf`. "After" adds the split binaries and the event subscription work of [pi-rust-extensions](https://github.com/yannelli/pi-rust-extensions). Pi alone finishes the six prompts in 15 ms, so almost all of a turn's overhead comes from extensions. The [full report](docs/results/2026-12-24.md) has both APIs, the feature suite, Pi v0.9.2 and each extension alone.
+"Before" is the single pi-rust-extensions binary at `aae4bbf`. "After" adds the split binaries and the event subscription work of [pi-rust-extensions](https://github.com/yannelli/pi-rust-extensions), first released in v0.5.36. Pi alone finishes the six prompts in 15 ms, so almost all of a turn's overhead comes from extensions. The [full report](docs/results/2026-12-24.md) has both APIs, the feature suite, Pi v0.9.2 and each extension alone.
 
 ## Quick start
 
