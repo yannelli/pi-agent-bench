@@ -27,7 +27,7 @@ Tiers are prefixes of one ranking, so each larger tier adds load to the previous
 | `popular` | `todo`, `web-search`, `subagents`, `permissions`, `hooks` |
 | `10` | `popular` plus `plan-mode`, `background-tasks`, `ask-user-question`, `tool-results`, `statusline` |
 | `15` | `10` plus `compactor`, `rewind`, `deferred`, `goal`, `timers` |
-| `all` | Every extension in the catalog (32 on 2026-12-24) |
+| `all` | Every extension in the catalog (33 on 2026-12-26) |
 | `solo:<name>` | One extension alone. `--tiers solo` runs each one. |
 
 The ranking follows how widely mainstream coding agents ship the same feature as a built-in or first-party feature:

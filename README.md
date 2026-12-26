@@ -44,7 +44,7 @@ python3 -m pi_agent_bench report results/run.jsonl --baseline old --fail-on-regr
 
 | Option | Values |
 | --- | --- |
-| `--tiers` | `none`, `popular` (5), `10`, `15`, `all` (32), `solo` (each extension alone) or `solo:<name>`. Tiers are prefixes of one popularity ranking; `python3 -m pi_agent_bench tiers` lists them. |
+| `--tiers` | `none`, `popular` (5), `10`, `15`, `all` (33), `solo` (each extension alone) or `solo:<name>`. Tiers are prefixes of one popularity ranking; `python3 -m pi_agent_bench tiers` lists them. |
 | `--suites` | `core`: six prompts with built-in tools only (chat, diagnose a failing test, fix it, print a 1,000-line log, write a file, follow up). `features`: todos and stored tool results, in tiers that load `todo` and `tool-results`. |
 | `--apis` | `openai-completions`, `anthropic-messages` |
 | `--rounds`, `--warmup` | Measured and discarded rounds; default 20 and 2. Each round runs every case once in a seeded random order. |
