@@ -13,7 +13,7 @@ RANKING = (
     "lens", "context-include", "claude-marketplace", "recap", "workflows",
     "ssh", "observational-memory", "typesafe", "iterm2", "compact-tui",
     "simple-goal", "ollama", "hybrid-router", "subscription-router", "chrome",
-    "computer-use", "todo-tree",
+    "computer-use", "todo-tree", "daemon",
 )
 TIERS = {"none": 0, "popular": 5, "10": 10, "15": 15, "all": len(RANKING)}
 SOLO = "solo:"
